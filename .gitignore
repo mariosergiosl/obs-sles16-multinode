@@ -1,0 +1,18 @@
+# Arquivos compilados de política SELinux (gerados localmente)
+configs/selinux/*.mod
+configs/selinux/*.pp
+
+# Overrides locais com credenciais reais
+configs/BSConfig.*.local
+configs/mariadb/*.local.cnf
+
+# Editores
+.vscode/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Temporários
+/tmp/
